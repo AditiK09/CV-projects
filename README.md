@@ -18,6 +18,10 @@ Implemented real-time facial feature detection using Haar-like cascade classifie
 
 * Visualized detections using bounding boxes and labels
 
+### ▶️ Usage
+- Run the script to start webcam-based detection.
+- Press `q` to stop the video stream and exit safely.
+
 ##### Key concepts: 
     * Haar-like features
     * object detection
